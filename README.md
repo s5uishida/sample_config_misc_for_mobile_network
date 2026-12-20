@@ -38,7 +38,7 @@
 19. [OAI-CN5G-UPF(PGW-U)](https://github.com/s5uishida/open5gs_epc_srsran_oai_upf_sample_config)
 20. [OAI-CN5G-UPF(eBPF/XDP UPF)](https://github.com/s5uishida/open5gs_5gc_ueransim_oai_upf_sample_config)
 
-- [Install MongoDB 8.0 and Open5GS WebUI](https://github.com/s5uishida/open5gs_install_mongodb_webui)
+- [Install MongoDB 9.0 and Open5GS WebUI](https://github.com/s5uishida/open5gs_install_mongodb_webui)
 - [A Note for Changing Network Interface of UPF from TUN to TAP in Open5GS](https://github.com/s5uishida/change_from_tun_to_tap_in_open5gs)
 
 <a id="free5gc"></a>
@@ -55,7 +55,7 @@
 8. [eUPF(eBPF/XDP UPF)](https://github.com/s5uishida/free5gc_ueransim_eupf_sample_config)
 9. [OAI-CN5G-UPF(eBPF/XDP UPF)](https://github.com/s5uishida/free5gc_ueransim_oai_upf_sample_config)
 
-- [Install MongoDB 8.0 and free5GC WebUI](https://github.com/s5uishida/free5gc_install_mongodb_webui)
+- [Install MongoDB 9.0 and free5GC WebUI](https://github.com/s5uishida/free5gc_install_mongodb_webui)
 - [A Note for Enabling NetworkInstance IE Encoding for free5GC v3.3.0](https://github.com/s5uishida/enable_network_instance_encoding_free5gc_v3_3_0)
 
 <a id="upf"></a>
